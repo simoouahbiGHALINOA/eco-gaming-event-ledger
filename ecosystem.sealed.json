@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-gaming-event-ledger",
+  "iv": "maCtZPu8MspCLd9f",
+  "authTag": "gBzxPLbkgrP9MMRj4R0dfw",
+  "ciphertext": "HlcyJIsbSQAGXmB8gxcLNzEfXaA0cdVwaW7HQ98Ubz_poE9WthGICa-nsAl1E22VgOqiGxTU2-vf1vgud6dLqz6a2op305iG4jSNQzRcCht5z5DGVdTm9jDDjb73d4hWt6Jz4kGfk5dttpaCGE3YB2dq0HJLKiWt-MOSveHmOlxEynU9U8N2bESUqSQ6ccHRcmKY7Tr-2sCLUgZTrduKepNnhWJ1JI1In83z0x6vB7yW0qWZLGIx3Q7sK4VGNGF5PH1NYFbze4iyfVapDGbHneQLHoDwzuuHLOINBXdtwtjVeLMR0ctlxkdID_IJIkEXowZb4pEdNSM2rJ1OD-cLF1pg7LezMrbUywPTZ_4sE-11_HhB_WElIl1HkTVMvBgd-AkSfmwDiCLW-kZZxMTM4PuinB7NExwQF6aa-7GwlYYBddcL6xJ8-plVmmn2Q7ddehXklIrLK4I-51RJn4Gz6r39UMOK3y2tNvAwxlDdgP8ldYVGdZuDtmDvqDthl-021cDdas2kMeS0CkOv_Wuy2QYLAe7QcOGnP4pB7MyOsVLZeZwtXtxZxxhcW_INkGz3sklIfZZWGhqDljZ92nxfI_uQaEVN9ASurvmSEaicVj-sZkItwnn0JLb1DEcojrBG_N_0P3aaHqA_J39V2cYTI0i8Y3nCCjR0L1DsRaHG5WzChOEfk3tHcTZVZUFkFgEeAD20CIURyDIWeI8ecLFfSuEXQyhdoANkZdE5a_CMlNochp-q-bVfuWdQSA",
+  "encryptedAt": "2026-12-11T07:34:32.995Z"
+}
